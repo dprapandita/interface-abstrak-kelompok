@@ -10,7 +10,13 @@ namespace GrabApp.Core
 
     public abstract class GrabService: IGrabPayment
     {
-        public string NamaLayanan { get; set; }
+        private string _namaLayanan;
+
+        public string NamaLayanan
+        {
+            get { return _namaLayanan; }
+            set { _namaLayanan = value; }
+        }
 
         public GrabService(string namaLayanan)
         {
@@ -57,7 +63,13 @@ namespace GrabApp.Core
 
     public class Mitra
     {
-        public string NamaMitra { get; set; }
+        private string _namaMitra;
+
+        public string NamaMitra
+        {
+            get { return _namaMitra; }
+            set { _namaMitra = value; }
+        }
 
         public Mitra(string nama)
         {
@@ -72,7 +84,13 @@ namespace GrabApp.Core
 
     public class Penumpang
     {
-        public string NamaPenumpang { get; set; }
+        private string _namaPenumpang;
+
+        public string NamaPenumpang
+        {
+            get { return _namaPenumpang; }
+            set { _namaPenumpang = value; }
+        }
 
         public Penumpang(string nama)
         {
